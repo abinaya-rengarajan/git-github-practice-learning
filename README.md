@@ -37,7 +37,7 @@
 
 - ### My Practice Repositories
 
-- [Repository 1](https://github.com/username/repo1)  
-- [Repository 2](https://github.com/username/repo2)  
-- [Repository 3](https://github.com/username/repo3)  
-- [Repository 4](https://github.com/username/repo4)  
+- [Repository 1](https://github.com/abinaya-rengarajan/githubemc1.git)  
+- [Repository 2](https://github.com/abinaya-rengarajan/githubemc2.git)  
+- [Repository 3](https://github.com/abinaya-rengarajan/mergeconflict.git)  
+- [Repository 4](https://github.com/abinaya-rengarajan/HtmlActorpage.git)  
